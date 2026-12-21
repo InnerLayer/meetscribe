@@ -1,5 +1,7 @@
 # meetscribe
 
+**[InnerLayer | Team & Entwicklung](https://github.com/orgs/InnerLayer/projects/2)**
+
 A Windows app that records meetings, transcribes them locally in German with Whisper large-v3-turbo through OpenVINO and keeps them in a queryable archive.
 
 ![Start page of the app](docs/start.png)
